@@ -330,7 +330,7 @@
     </div>
   </section>
 
-  <!-- ===== 7. ĐĂNG KÝ THAM DỰ ===== (trường: fullName, salutation (Ông/Bà), phone, email, role (chức danh đầy đủ, vd Giám đốc đối nội JCI Khanhhoa), organizationTitle (chức danh tại đơn vị, vd Giám đốc công ty ABC Solutions), avatarUrl (CHƯA có: sau này tải ảnh đã cắt lên R2 rồi điền URL, xem uploadAvatarToR2), attendGala (tick, 450k hội viên / 500k khách ngoài), consent. Chưa có thanh toán. Nơi nhận dữ liệu: đặt URL vào ENDPOINT ở script cuối trang; để trống thì form KHÔNG gửi đi đâu) -->
+  <!-- ===== 7. ĐĂNG KÝ THAM DỰ ===== (trường: fullName, salutation (hiển thị Anh/Chị; giá trị gửi đi vẫn là Ông/Bà vì máy chủ dựa vào đó ghi giới tính), phone, email, role (chức danh đầy đủ, vd Giám đốc đối nội JCI Khanhhoa), organizationTitle (chức danh tại đơn vị, vd Giám đốc công ty ABC Solutions), avatarUrl (CHƯA có: sau này tải ảnh đã cắt lên R2 rồi điền URL, xem uploadAvatarToR2), attendGala (tick, 450k hội viên / 500k khách ngoài), consent. Chưa có thanh toán. Nơi nhận dữ liệu: đặt URL vào ENDPOINT ở script cuối trang; để trống thì form KHÔNG gửi đi đâu) -->
   <section class="sec reg" id="dang-ky" aria-label="Đăng ký tham dự">
     <div class="sec__bg" aria-hidden="true"></div>
     <div class="reg__inner">
@@ -348,8 +348,8 @@
             <label class="field__label" for="f-xh">Xưng hô <b>*</b></label>
             <select id="f-xh" name="salutation" required data-required="Vui lòng chọn cách xưng hô.">
               <option value="">Chọn xưng hô</option>
-              <option value="Ông">Ông</option>
-              <option value="Bà">Bà</option>
+              <option value="Ông">Anh</option>
+              <option value="Bà">Chị</option>
               <option value="khac">Khác</option>
             </select>
           </div>
@@ -383,7 +383,7 @@
           </div>
           <div class="field field--full">
             <fieldset class="who">
-              <legend class="field__label">Ông/Bà đến từ?</legend>
+              <legend class="field__label">Anh/Chị đến từ?</legend>
               <label class="who__opt"><input type="radio" name="memberType" value="member" required data-required="Vui lòng chọn Hội viên JCI Khanhhoa hoặc Khách mời."><span>Hội viên JCI Khanhhoa</span></label>
               <label class="who__opt"><input type="radio" name="memberType" value="guest"><span>Khách mời</span></label>
             </fieldset>
@@ -481,6 +481,6 @@
 <script src="/js/ntt.js"></script>
 <script src="/js/config.js"></script>
 <script src="/js/api.js?v=2"></script>
-<script src="/js/form.js?v=6"></script>
+<script src="/js/form.js?v=7"></script>
 </body>
 </html>

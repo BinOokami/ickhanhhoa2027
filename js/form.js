@@ -185,7 +185,7 @@
       const payload={fullName:t('fullName'),salutation:(t('salutation')==='khac'?'':t('salutation')),phone:t('phone'),email:t('email'),
         role:t('role'),organizationTitle:t('organizationTitle'),
         memberType:who(),attendGala:document.getElementById('f-gala').checked,galaFee:document.getElementById('f-gala').checked?FEE[who()]:0,consent:true,idempotencyKey:key};
-      who2=(payload.salutation?payload.salutation+' ':'')+payload.fullName;
+      who2=({'Ông':'Anh ','Bà':'Chị '}[payload.salutation]||'')+payload.fullName;
       phone=normPhone(payload.phone);
       // chỉ tải ảnh lên một lần cho mỗi ảnh đã cắt (gửi lại sau lỗi không tải lại).
       // Máy chủ ảnh lỗi hoặc quá 20 giây: VẪN đăng ký, để trống ảnh, Ban tổ chức xin ảnh sau.
