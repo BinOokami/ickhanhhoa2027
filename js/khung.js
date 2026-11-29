@@ -90,5 +90,5 @@
   });
 
   cv.width=cv.height=SIZE; setEnabled(false);
-  frame.onload=draw; frame.src='/assets/avatar-frame.png'; draw();
+  frame.onload=draw; frame.src='/assets/avatar-frame.png?v=2'; draw();
 })();
