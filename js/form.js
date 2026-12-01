@@ -183,7 +183,7 @@
     try{
       const fd=new FormData(form),t=k=>String(fd.get(k)||'').trim();
       const payload={fullName:t('fullName'),salutation:(t('salutation')==='khac'?'':t('salutation')),phone:t('phone'),email:t('email'),
-        role:t('role'),organizationTitle:t('organizationTitle'),
+        role:t('role'),organizationTitle:t('organizationTitle'),company:t('company'),
         memberType:who(),attendGala:document.getElementById('f-gala').checked,galaFee:document.getElementById('f-gala').checked?FEE[who()]:0,consent:true,idempotencyKey:key};
       who2=({'Ông':'Anh ','Bà':'Chị '}[payload.salutation]||'')+payload.fullName;
       phone=normPhone(payload.phone);

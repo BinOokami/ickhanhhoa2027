@@ -330,7 +330,7 @@
     </div>
   </section>
 
-  <!-- ===== 7. ĐĂNG KÝ THAM DỰ ===== (trường: fullName, salutation (hiển thị Anh/Chị; giá trị gửi đi vẫn là Ông/Bà vì máy chủ dựa vào đó ghi giới tính), phone, email, role (chức danh đầy đủ, vd Giám đốc đối nội JCI Khanhhoa), organizationTitle (chức danh tại đơn vị, vd Giám đốc công ty ABC Solutions), avatarUrl (CHƯA có: sau này tải ảnh đã cắt lên R2 rồi điền URL, xem uploadAvatarToR2), attendGala (tick, 450k hội viên / 500k khách ngoài), consent. Chưa có thanh toán. Nơi nhận dữ liệu: đặt URL vào ENDPOINT ở script cuối trang; để trống thì form KHÔNG gửi đi đâu) -->
+  <!-- ===== 7. ĐĂNG KÝ THAM DỰ ===== (trường: fullName, salutation (hiển thị Anh/Chị; giá trị gửi đi vẫn là Ông/Bà vì máy chủ dựa vào đó ghi giới tính), phone, email, role (chức danh đầy đủ, vd Giám đốc đối nội JCI Khanhhoa), organizationTitle (chức vụ tại đơn vị, vd Giám đốc), company (công ty / đơn vị, không bắt buộc), avatarUrl (CHƯA có: sau này tải ảnh đã cắt lên R2 rồi điền URL, xem uploadAvatarToR2), attendGala (tick, 450k hội viên / 500k khách ngoài), consent. Chưa có thanh toán. Nơi nhận dữ liệu: đặt URL vào ENDPOINT ở script cuối trang; để trống thì form KHÔNG gửi đi đâu) -->
   <section class="sec reg" id="dang-ky" aria-label="Đăng ký tham dự">
     <div class="sec__bg" aria-hidden="true"></div>
     <div class="reg__inner">
@@ -361,13 +361,17 @@
             <label class="field__label" for="f-email">Email <b>*</b></label>
             <input id="f-email" name="email" type="email" required maxlength="100" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" autocomplete="email" placeholder="ten@email.com" data-required="Vui lòng nhập email." data-invalid="Email không hợp lệ.">
           </div>
-          <div class="field">
+          <div class="field field--full">
             <label class="field__label" for="f-role">Chức danh tại các hiệp hội</label>
             <input id="f-role" name="role" type="text" maxlength="80" placeholder="VD: Giám đốc đối nội JCI Khanhhoa">
           </div>
           <div class="field">
-            <label class="field__label" for="f-orgtitle">Chức vụ / Doanh nghiệp</label>
-            <input id="f-orgtitle" name="organizationTitle" type="text" maxlength="80" autocomplete="organization-title" placeholder="VD: Giám đốc công ty ABC Solutions">
+            <label class="field__label" for="f-orgtitle">Chức vụ</label>
+            <input id="f-orgtitle" name="organizationTitle" type="text" maxlength="80" autocomplete="organization-title" placeholder="VD: Giám đốc">
+          </div>
+          <div class="field">
+            <label class="field__label" for="f-company">Công ty / đơn vị</label>
+            <input id="f-company" name="company" type="text" maxlength="120" autocomplete="organization" placeholder="VD: Công ty ABC Solutions">
           </div>
           <div class="field field--full">
             <span class="field__label" id="lbl-avatar">Ảnh chân dung (dùng làm thiệp mời) <b>*</b></span>
@@ -481,6 +485,6 @@
 <script src="/js/ntt.js"></script>
 <script src="/js/config.js"></script>
 <script src="/js/api.js?v=2"></script>
-<script src="/js/form.js?v=7"></script>
+<script src="/js/form.js?v=8"></script>
 </body>
 </html>
