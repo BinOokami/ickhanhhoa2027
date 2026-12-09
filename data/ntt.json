@@ -8,6 +8,13 @@
    "url": ""
   },
   {
+   "name": "Trí Linh Jewelry",
+   "tier": "vang",
+   "logo": "/assets/ntt/tri-linh-jewelry.webp?v=1",
+   "url": "",
+   "fill": true
+  },
+  {
    "name": "Acen Group",
    "tier": "vang",
    "logo": "/assets/ntt/acen-group.webp?v=1",
@@ -20,22 +27,15 @@
    "url": ""
   },
   {
-   "name": "DeCollab",
-   "tier": "vang",
-   "logo": "/assets/ntt/decollab.webp?v=1",
-   "url": "",
-   "fill": true
-  },
-  {
    "name": "Rangfarm",
    "tier": "vang",
    "logo": "/assets/ntt/rangfarm.webp?v=1",
    "url": ""
   },
   {
-   "name": "Trí Linh Jewelry",
+   "name": "DeCollab",
    "tier": "vang",
-   "logo": "/assets/ntt/tri-linh-jewelry.webp?v=1",
+   "logo": "/assets/ntt/decollab.webp?v=1",
    "url": "",
    "fill": true
   },
