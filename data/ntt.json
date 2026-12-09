@@ -1,4 +1,67 @@
 {
- "_ghi_chu": "Mỗi NTT một dòng: tier = kc | vang | bac | dh. logo = link ảnh (R2 hoặc /assets/...). url = website NTT (có thể bỏ trống). Danh sách rỗng thì trang hiện 'đang được cập nhật'.",
- "items": []
+ "_ghi_chu": "Mỗi NTT một dòng: tier = kc | vang | bac | dh. logo = link ảnh (R2 hoặc /assets/...). url = website NTT (có thể bỏ trống). Danh sách rỗng thì trang hiện 'đang được cập nhật'. fill = true: ảnh 16:9 phủ kín cả ô (không chừa viền kem).",
+ "items": [
+  {
+   "name": "Nghĩa Shop Phone",
+   "tier": "kc",
+   "logo": "/assets/ntt/nghia-shop-phone.webp?v=1",
+   "url": ""
+  },
+  {
+   "name": "Acen Group",
+   "tier": "vang",
+   "logo": "/assets/ntt/acen-group.webp?v=1",
+   "url": ""
+  },
+  {
+   "name": "DailyVe",
+   "tier": "vang",
+   "logo": "/assets/ntt/dailyve.webp?v=1",
+   "url": ""
+  },
+  {
+   "name": "DeCollab",
+   "tier": "vang",
+   "logo": "/assets/ntt/decollab.webp?v=1",
+   "url": "",
+   "fill": true
+  },
+  {
+   "name": "Rangfarm",
+   "tier": "vang",
+   "logo": "/assets/ntt/rangfarm.webp?v=1",
+   "url": ""
+  },
+  {
+   "name": "Trí Linh Jewelry",
+   "tier": "vang",
+   "logo": "/assets/ntt/tri-linh-jewelry.webp?v=1",
+   "url": "",
+   "fill": true
+  },
+  {
+   "name": "Chamlaco",
+   "tier": "dh",
+   "logo": "/assets/ntt/chamlaco.webp?v=1",
+   "url": ""
+  },
+  {
+   "name": "Fermentech",
+   "tier": "dh",
+   "logo": "/assets/ntt/fermentech.webp?v=1",
+   "url": ""
+  },
+  {
+   "name": "Hi-Bee Academy",
+   "tier": "dh",
+   "logo": "/assets/ntt/hi-bee-academy.webp?v=1",
+   "url": ""
+  },
+  {
+   "name": "Voco Scenia Bay Nha Trang",
+   "tier": "dh",
+   "logo": "/assets/ntt/voco.webp?v=1",
+   "url": ""
+  }
+ ]
 }
