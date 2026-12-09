@@ -24,7 +24,8 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/css/site.css">
-<link rel="stylesheet" href="/css/ntt.css?v=7">
+<link rel="stylesheet" href="/css/ntt.css?v=8">
+<link rel="stylesheet" href="/css/ntt-logo.css?v=1">
 </head>
 <body class="page-ntt">
 <div id="site-nav"></div>
@@ -41,6 +42,18 @@
       <div class="nt__cta">
         <a class="btn btn--lg" href="https://drive.google.com/file/d/1BAM9rvSbhQFM8JYIjZy51aGJTyK-bPAx/view?usp=sharing" target="_blank" rel="noopener">Hồ sơ mời tài trợ</a>
         <a class="btn btn--ghost btn--lg" href="#dang-ky-tai-tro">Liên hệ đăng ký</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Nhà tài trợ hiện tại (đọc từ /data/ntt.json, cùng nguồn với trang chủ) ===== -->
+  <section class="nt" id="nha-tai-tro-hien-tai" style="--sec-img:url('/assets/bg/bg-3.webp')">
+    <div class="nt__bg" aria-hidden="true"></div>
+    <div class="nt__in">
+      <h2 class="nt__h2">Nhà tài trợ đồng hành</h2>
+      <div class="nt__logos">
+        <p class="nt__empty" id="nttEmpty">Danh sách NTT đang được cập nhật.</p>
+        <div id="nttList"></div>
       </div>
     </div>
   </section>
@@ -122,7 +135,7 @@
     <div class="nt__bg" aria-hidden="true"></div>
     <div class="nt__in">
       <h2 class="nt__h2">Đăng ký gian hàng tại sự kiện</h2>
-      <p class="soon"><b>Sắp mở đăng ký.</b> Ban tổ chức sẽ thông báo ngay khi cổng đăng ký gian hàng được&nbsp;mở.</p>
+      <p class="soon">Liên hệ <b>VED Bảo Lê</b> - <a href="tel:0935751276">0935 751 276</a></p>
     </div>
   </section>
 </main>
@@ -130,5 +143,6 @@
 <div id="site-foot"></div>
 <script src="/js/layout.js?v=7"></script>
 <script src="/js/goi-ntt.js?v=4"></script>
+<script src="/js/ntt.js?v=ntt9"></script>
 </body>
 </html>

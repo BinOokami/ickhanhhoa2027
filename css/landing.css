@@ -312,51 +312,7 @@ main{overflow-x:clip}
      letter-spacing:.02em;font-size:clamp(32px,3.8vw,56px);color:var(--ivory)}
 .spon__empty{padding:clamp(40px,5vw,64px) 0 0;text-align:center;font-family:var(--body);font-size:clamp(15px,1.3vw,18px);color:rgba(255,248,235,.85)}
 .spon__cta{margin-top:clamp(22px,2.6vw,32px);display:flex;flex-wrap:wrap;justify-content:center;gap:12px 14px}
-.tier{margin-top:clamp(18px,2vw,26px)}
-.tier__name{display:flex;align-items:center;gap:16px;margin-bottom:10px;font-family:var(--head);font-weight:700;text-transform:uppercase;
-     letter-spacing:.14em;font-size:clamp(14px,1.3vw,18px);color:var(--gold)}
-.tier__name::before,.tier__name::after{content:"";flex:1;height:1px;background:rgba(255,248,235,.28)}
-.tier__logos{--gap:clamp(10px,1.4vw,18px);display:flex;flex-wrap:wrap;justify-content:center;gap:var(--gap)}
-.logo{display:grid;place-items:center;aspect-ratio:16/9;border-radius:14px;background:rgba(255,248,235,.93);
-     font-family:var(--display);font-weight:600;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(27,11,3,.32);
-     box-shadow:0 12px 30px rgba(0,0,0,.25)}
-.logo img{max-width:80%;max-height:70%;object-fit:contain}
-.logo--fill{overflow:hidden}   /* ảnh 16:9 phủ kín ô (nền đen / ảnh chụp) */
-.logo--fill img{width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
-/* di chuột vào: zoom nhẹ (ô có link thì đổ bóng thêm) */
-.logo{transition:transform .25s ease,box-shadow .25s}
-.logo:hover{transform:scale(1.07);position:relative;z-index:2}
-a.logo:hover,a.logo:focus-visible{transform:scale(1.07);box-shadow:0 16px 34px rgba(0,0,0,.35)}
-.spon__empty[hidden]{display:none}
-.tier--kc .logo{width:clamp(190px,18vw,232px)}   /* Kim Cương: ô lớn, có tên bên dưới */
-.logo-card{display:flex;flex-direction:column;align-items:center;gap:12px}
-.logo__name{margin:0;font-family:var(--head);font-weight:700;font-size:clamp(15px,1.5vw,20px);letter-spacing:.14em;text-transform:uppercase;color:var(--cream,#fff8eb);text-align:center}
-/* mọi ô logo tỉ lệ 16:9. Vàng: 5 ô/hàng · Bạc: 7 ô/hàng · Đồng hành: 8 ô/hàng (nhỏ dần theo hạng). Thừa ô thì tự xuống hàng, hàng cuối căn giữa */
-.tier--vang .logo{width:calc((100% - 4*var(--gap))/5*.82)}   /* Vàng nhỏ lại ~26%: hàng Vàng không cần dài bằng hàng Bạc */
-.tier--bac .logo{width:calc((100% - 6*var(--gap))/7)}
-.tier--dh .logo{width:calc((100% - 7*var(--gap))/8*1.2285)}
-
-/* viền theo hạng: kim cương (băng xanh) · vàng · bạc · đồng (hạng Đồng hành). Nền ô giữ đặc để viền chuyển màu không lộ xuyên qua */
-.tier .logo{border:3px solid transparent;background:linear-gradient(#fff8eb,#fff8eb) padding-box,var(--rim) border-box}
-.tier--kc{--rim:linear-gradient(120deg,#7fd8ff,#ffffff,#4fb3ff,#d6f3ff,#9cc4ff,#7fd8ff,#ffffff,#4fb3ff,#d6f3ff)}   /* viền Kim Cương: chỉ các tông xanh băng, chạy chậm */
-.tier--kc .logo{border-width:4px;background-size:100% 100%,300% 300%;animation:rimflow 24s linear infinite;box-shadow:0 0 0 1px rgba(200,240,255,.35),0 14px 40px rgba(120,200,255,.28)}
-.tier--vang{--rim:linear-gradient(120deg,#ffe27a,#f2b705,#fff3b0,#e8ab00,#ffe27a,#f2b705,#fff3b0,#e8ab00,#ffe27a)}   /* viền Vàng: vàng tươi, ít nâu, chạy chậm */
-.tier--vang .logo{border-width:4px;background-size:100% 100%,300% 300%;animation:rimflow 28s linear infinite}
-.tier--bac{--rim:linear-gradient(135deg,#ffffff,#b9bfc6 35%,#8a9199 60%,#f1f3f5 85%,#aab0b7)}
-.tier--dh{--rim:linear-gradient(135deg,#f0b27a,#cd7f32 35%,#8a4b1b 60%,#e7a266 85%,#b86a2a)}
-.tier .logo--fill{background:linear-gradient(#000,#000) padding-box,var(--rim) border-box}
-.tier--kc .logo--fill,.tier--vang .logo--fill{background-size:100% 100%,300% 300%}
-@keyframes rimflow{from{background-position:0 0,0% 50%}to{background-position:0 0,300% 50%}}
-@media (prefers-reduced-motion:reduce){.tier--kc .logo,.tier--vang .logo{animation:none}.logo,.logo:hover{transition:none}}
-@media (max-width:900px){
-  .tier--vang .logo{width:calc((100% - 2*var(--gap))/3)}
-  .tier--bac .logo,.tier--dh .logo{width:calc((100% - 3*var(--gap))/4)}
-}
-@media (max-width:560px){
-  .tier--vang .logo{width:calc((100% - var(--gap))/2)}
-  .tier--bac .logo,.tier--dh .logo{width:calc((100% - 2*var(--gap))/3)}
-  .logo{font-size:9px;letter-spacing:.1em}
-}
+/* (CSS ô logo theo hạng nằm ở css/ntt-logo.css) */
 
 
 /* ===== 8. Về JCI Khanhhoa: chữ bên trái trên nền cam, ảnh bên phải mờ dần vào nền ===== */
