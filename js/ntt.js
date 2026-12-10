@@ -20,6 +20,13 @@
     el.className = "logo" + (it.fill ? " logo--fill" : "");
     if (url) { el.href = url; el.target = "_blank"; el.rel = "noopener sponsored"; el.title = it.name; }
     el.setAttribute("aria-label", it.name);
+    if (!it.logo) {                                   // cá nhân không có logo: thẻ chữ tên + vai trò
+      el.className += " logo--text";
+      var who = document.createElement("span"); who.className = "logo__who"; who.textContent = it.name;
+      var role = document.createElement("span"); role.className = "logo__role"; role.textContent = it.role;
+      el.appendChild(who); el.appendChild(role);
+      return el;
+    }
     var img = document.createElement("img");
     img.src = it.logo; img.alt = it.name; img.loading = "lazy";
     img.onerror = function () { img.remove(); el.textContent = it.name; };   // ảnh lỗi: hiện chữ tên NTT
@@ -33,7 +40,7 @@
       var items = (d && d.items) || [];
       var shown = 0;
       TIERS.forEach(function (t) {
-        var list = items.filter(function (it) { return it.tier === t.key && it.logo; });
+        var list = items.filter(function (it) { return it.tier === t.key && (it.logo || it.role); });
         if (!list.length) return;
         shown += list.length;
         var tier = document.createElement("div"); tier.className = "tier tier--" + t.key;

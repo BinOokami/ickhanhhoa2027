@@ -14,6 +14,11 @@
 .logo{transition:transform .25s ease,box-shadow .25s}
 .logo:hover{transform:scale(1.07);position:relative;z-index:2}
 a.logo:hover,a.logo:focus-visible{transform:scale(1.07);box-shadow:0 16px 34px rgba(0,0,0,.35)}
+/* thẻ chữ cho NTT cá nhân: tên, gạch nhỏ, vai trò. Cỡ chữ co theo bề ngang ô */
+.logo--text{container-type:inline-size;align-content:center;justify-items:center;row-gap:3px;letter-spacing:0;text-decoration:none}
+.logo__who{font-family:var(--head);font-weight:700;font-size:12.5cqw;line-height:1.15;letter-spacing:.02em;text-transform:uppercase;white-space:nowrap;color:#1b0b03}
+.logo__role{font-family:var(--display);font-weight:600;font-size:7.5cqw;line-height:1;letter-spacing:.32em;text-transform:uppercase;color:#8a4b1b}
+.logo__role::before{content:"";display:block;width:2.6em;height:2px;margin:0 auto 3cqw;background:#cd7f32}
 .spon__empty[hidden]{display:none}
 .tier--kc .logo{width:clamp(190px,18vw,232px)}   /* Kim Cương: ô lớn, có tên bên dưới */
 .logo-card{display:flex;flex-direction:column;align-items:center;gap:12px}
@@ -21,7 +26,7 @@ a.logo:hover,a.logo:focus-visible{transform:scale(1.07);box-shadow:0 16px 34px r
 /* mọi ô logo tỉ lệ 16:9. Vàng: 5 ô/hàng · Bạc: 7 ô/hàng · Đồng hành: 8 ô/hàng (nhỏ dần theo hạng). Thừa ô thì tự xuống hàng, hàng cuối căn giữa */
 .tier--vang .logo{width:calc((100% - 4*var(--gap))/5*.82)}   /* Vàng nhỏ lại ~26%: hàng Vàng không cần dài bằng hàng Bạc */
 .tier--bac .logo{width:calc((100% - 6*var(--gap))/7)}
-.tier--dh .logo{width:calc((100% - 7*var(--gap))/8*1.2285)}
+.tier--dh .logo{width:calc((100% - 7*var(--gap))/7)}
 
 /* viền theo hạng: kim cương (băng xanh) · vàng · bạc · đồng (hạng Đồng hành). Nền ô giữ đặc để viền chuyển màu không lộ xuyên qua */
 .tier .logo{border:3px solid transparent;background:linear-gradient(#fff8eb,#fff8eb) padding-box,var(--rim) border-box}
